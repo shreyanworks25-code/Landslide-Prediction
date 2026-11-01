@@ -1,5 +1,4 @@
-# Large datasets
-data/
+﻿# Large datasets
 *.npy
 *.npz
 *.nc
@@ -9,6 +8,7 @@ data/
 *.keras
 *.pt
 *.pth
+!results/utae_results/utae.weights.h5
 
 # Python
 __pycache__/

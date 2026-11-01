@@ -1,0 +1,7 @@
+Model,Test accuracy
+Logistic Regression,0.73
+Logistic Regression (scaled),0.744
+Random Forest,0.83
+Gradient Boosting (12 features),0.838
+Gradient Boosting (19 features),0.84
+"Gradient Boosting (19 features, tuned)",0.85

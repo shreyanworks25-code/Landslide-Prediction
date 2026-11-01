@@ -1,0 +1,2 @@
+Validation dice: 0.3135
+Loss: 0.7488
