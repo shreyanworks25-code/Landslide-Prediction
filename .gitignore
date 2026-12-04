@@ -19,3 +19,7 @@ __pycache__/
 
 # Colab / temporary files
 /content/
+
+.venv
+
+
