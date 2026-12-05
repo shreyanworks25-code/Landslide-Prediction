@@ -21,5 +21,6 @@ __pycache__/
 /content/
 
 .venv
+satellite_figures_upload.zip
 
 
