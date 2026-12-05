@@ -24,3 +24,5 @@ __pycache__/
 satellite_figures_upload.zip
 
 
+/sen12_patches
+/sen12_cache
