@@ -19,3 +19,10 @@ __pycache__/
 
 # Colab / temporary files
 /content/
+
+.venv
+satellite_figures_upload.zip
+
+
+/sen12_patches
+/sen12_cache
